@@ -12,7 +12,7 @@
   * **_Stretch_** A visitor can create an additional cohort and the associated players to track the results within Iron Pong
   * **_Stretch_** Users can create a bracket (from selection of # of players) to randomly assign seeding during a tournament
 
-#### Identified Milestones
+#### Identified Rabbit Holes
   * How do I get a list of players that can play and results tracked (members of a cohort)
   * Calculating player stats for leaderboard
   * Sorting the leaderboard without entire partial refresh
