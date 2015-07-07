@@ -17,7 +17,7 @@
   * Calculating player stats for leaderboard
   * Sorting the leaderboard without entire partial refresh
   * Setting authorization rules so that only members of a cohort can submit results
-  * Based on auth_id, users can only submit game results for games they participated in (also _delete / edit also_)
+  * Based on auth_id, users can only submit game results for games they participated in (also _delete / edit_)
 
 #### Release Plan
   * 0.0.0--yak-shaving
