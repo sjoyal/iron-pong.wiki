@@ -4,8 +4,8 @@
   * Visitors can see a cohort leaderboard of players to learn about a players wins, losses, win %, and games played
   * Visitors can click on a recent game from a recent games list on the leaderboard page, and view details related to that game
   * Visitors can sort the leaderboard by various metrics so they can analyze rankings further
-  * A player can authenticate so that he or she can submit table tennis game results
-  * A player's authentication can persist after refresh so that additional navigation and results submission can take place
+  * Players can authenticate so that they can submit table tennis game results
+  * A player's authentication persists for set amount of time so that additional navigation and results submission can take place
   * **_Stretch_** Players can comment on individual game results so that they can talk trash to other players
   * **_Stretch_** A player can update his/her profile with player information so the profile reflects desired bio details
   * **_Stretch_** Visitors can view a players bio so they can understand the challenges in playing that player
