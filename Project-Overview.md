@@ -25,7 +25,7 @@
 
 #### Release Plan
   * 0.0.0--yak-shaving
-  * 0.1.0--scaffolding
+  * [0.1.0--scaffolding](https://github.com/sjoyal/iron-pong/milestones/scaffolding--dummy%20data)
   * 0.2.0--leaderboard-results-dummy-data
   * 0.3.0--leaderboard-sort
   * 0.4.0--player-authentication-authorization-persists
