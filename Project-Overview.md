@@ -12,7 +12,7 @@
   * Players can see the game results submission page [#22](https://github.com/sjoyal/iron-pong/issues/22)
   * Players can select players, enter score, enter winner, and enter game summary on the game results submission page [#23](https://github.com/sjoyal/iron-pong/issues/23)
   * Players can login / authenticate so that they can access the form fields on the game results submission page [#21](https://github.com/sjoyal/iron-pong/issues/21)
-  * A player's authentication persists for set amount of time so that additional navigation and results submission can take place
+  * A player's authentication persists for set amount of time so that additional navigation and results submission can take place [#24](https://github.com/sjoyal/iron-pong/issues/24)
   * Players can log out so that they become unauthenticated visitors again
 
 #### Stretch
