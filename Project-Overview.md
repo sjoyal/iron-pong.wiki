@@ -6,9 +6,9 @@
   * Visitors can see a cohort leaderboard of players to see who has the most wins [#17](https://github.com/sjoyal/iron-pong/issues/17)
   * Visitors can see a list of the results for the most recent 10 games played [#18](https://github.com/sjoyal/iron-pong/issues/18)
   * Visitors can click on a recent game from the recent games list and view details related to that game [#19](https://github.com/sjoyal/iron-pong/issues/19)
-  * Visitors can see a cohort leaderboard of players to see who has the most losses
-  * Visitors can see a cohort leaderboard of players to see who has the highest win percentage
-  * Visitors can see a cohort leaderboard of players to see who has played the most games
+  * Visitors can see a cohort leaderboard of players to see who has the most losses [#20](https://github.com/sjoyal/iron-pong/issues/20)
+  * Visitors can see a cohort leaderboard of players to see who has the highest win percentage [#20](https://github.com/sjoyal/iron-pong/issues/20)
+  * Visitors can see a cohort leaderboard of players to see who has played the most games [#20](https://github.com/sjoyal/iron-pong/issues/20)
   * Players can login / authenticate so that they can access the form fields on the game results submission page
   * Players can select players, enter score, enter winner, and enter game summary on the game results submission page
   * A player's authentication persists for set amount of time so that additional navigation and results submission can take place
