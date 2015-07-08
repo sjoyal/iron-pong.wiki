@@ -15,7 +15,7 @@
 #### Identified Rabbit Holes
   * How do I get a list of players that can play and results tracked (members of a cohort)
   * Calculating player stats for leaderboard
-  * Sorting the leaderboard without entire partial refresh
+  * Sorting the leaderboard table without entire partial refresh
   * Setting authorization rules so that only members of a cohort can submit results
   * Based on auth_id, users can only submit game results for games they participated in (also _delete / edit_)
 
