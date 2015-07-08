@@ -3,11 +3,16 @@
 ### User Stories
 
 #### MVP
-  * Visitors can see a cohort leaderboard of players to learn about a players wins, losses, win %, and games played
-  * Visitors can click on a recent game from a recent games list on the leaderboard page, and view details related to that game
-  * Visitors can sort the leaderboard by various metrics so they can analyze rankings further
-  * Players can authenticate so that they can submit table tennis game results
+  * Visitors can see a cohort leaderboard of players to see who has the most wins
+  * Visitors can see a list of the results for the most recent 10 games played
+  * Visitors can click on a recent game from the recent games list and view details related to that game
+  * Visitors can see a cohort leaderboard of players to see who has the most losses
+  * Visitors can see a cohort leaderboard of players to see who has the highest win percentage
+  * Visitors can see a cohort leaderboard of players to see who has played the most games
+  * Players can login / authenticate so that they can access the form fields on the game results submission page
+  * Players can select players, enter score, enter winner, and enter game summary on the game results submission page
   * A player's authentication persists for set amount of time so that additional navigation and results submission can take place
+  * Players can log out so that they become unauthenticated visitors again
 
 #### Stretch
   * Players can comment on individual game results so that they can talk trash to other players
@@ -24,7 +29,7 @@
   * Users can only delete/edit game results that they submitted
 
 #### Release Plan
-  * 0.0.0--yak-shaving
+  * [0.0.0--yak-shaving](https://github.com/sjoyal/iron-pong/milestones/yak-shaving)
   * [0.1.0--scaffolding](https://github.com/sjoyal/iron-pong/milestones/scaffolding)
   * 0.2.0--leaderboard-results-dummy-data
   * 0.3.0--leaderboard-sort
