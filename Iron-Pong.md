@@ -6,7 +6,7 @@ Iron Pong is a site for tracking table tennis game results for students in a coh
   
   **Fact** - Using tick marks on a white board to track results isn't very hipster
   
-  **Fact** - Hipsters probably wouldn't track scores bc yoga
+  **Fact** - Hipsters probably wouldn't track scores
   
   **Faction** - I'm creating this site because it will help support my claim of being the best table tennis player in _2015--SUMMER--FEE_
 
