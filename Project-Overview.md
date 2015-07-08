@@ -1,16 +1,20 @@
 ## Pongers gonna plan
 
-#### User Stories
+### User Stories
+
+#### MVP
   * Visitors can see a cohort leaderboard of players to learn about a players wins, losses, win %, and games played
   * Visitors can click on a recent game from a recent games list on the leaderboard page, and view details related to that game
   * Visitors can sort the leaderboard by various metrics so they can analyze rankings further
   * Players can authenticate so that they can submit table tennis game results
   * A player's authentication persists for set amount of time so that additional navigation and results submission can take place
-  * **_Stretch_** Players can comment on individual game results so that they can talk trash to other players
-  * **_Stretch_** A player can update his/her profile with player information so the profile reflects desired bio details
-  * **_Stretch_** Visitors can view a players bio so they can understand the challenges in playing that player
-  * **_Stretch_** A visitor can create an additional cohort and the associated players to track the results within Iron Pong
-  * **_Stretch_** Users can create a bracket (from selection of # of players) to randomly assign seeding during a tournament
+
+#### Stretch
+  * Players can comment on individual game results so that they can talk trash to other players
+  * A player can update his/her profile with player information so the profile reflects desired bio details
+  * Visitors can view a players bio so they can understand the challenges in playing that player
+  * A visitor can create an additional cohort and the associated players to track the results within Iron Pong
+  * Users can create a bracket (from selection of # of players) to randomly assign seeding during a tournament
 
 #### Identified Rabbit Holes
   * How do I get a list of players that can play and results tracked (members of a cohort)
