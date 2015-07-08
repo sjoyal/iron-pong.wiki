@@ -5,7 +5,7 @@
 #### MVP
   * Visitors can see a cohort leaderboard of players to see who has the most wins [#17](https://github.com/sjoyal/iron-pong/issues/17)
   * Visitors can see a list of the results for the most recent 10 games played [#18](https://github.com/sjoyal/iron-pong/issues/18)
-  * Visitors can click on a recent game from the recent games list and view details related to that game
+  * Visitors can click on a recent game from the recent games list and view details related to that game [#19](https://github.com/sjoyal/iron-pong/issues/19)
   * Visitors can see a cohort leaderboard of players to see who has the most losses
   * Visitors can see a cohort leaderboard of players to see who has the highest win percentage
   * Visitors can see a cohort leaderboard of players to see who has played the most games
