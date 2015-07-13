@@ -1,8 +1,8 @@
 #### Release Plan
-  * [ ] [0.0.0--yak-shaving](https://github.com/sjoyal/iron-pong/milestones/yak-shaving)
-  * [ ] [0.1.0--scaffolding](https://github.com/sjoyal/iron-pong/milestones/scaffolding)
-  * [ ] 0.2.0--submit-game-results
-  * [ ] 0.3.0--recent-results-view-live-data
+  * [x] [0.0.0--yak-shaving](https://github.com/sjoyal/iron-pong/milestones/yak-shaving)
+  * [x] [0.1.0--scaffolding](https://github.com/sjoyal/iron-pong/milestones/scaffolding)
+  * [x] 0.2.0--submit-game-results
+  * [x] 0.3.0--recent-results-view-live-data
   * 0.4.0--leaderboard-view-live-data
   * 0.5.0--navigation-$stateParams
   * 0.6.0--player-authentication-persists (login page, return visitors if unauthenticated?)
