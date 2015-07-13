@@ -1,7 +1,7 @@
 ### Deadlines:
   * [x] **First Wednesday:** Planning
-  * [ ] **First Friday:** Yak Shaving (0.0.0)
-  * [ ] **Second Monday:** First Features
+  * [x] **First Friday:** Yak Shaving (0.0.0)
+  * [x] **Second Monday:** First Features
   * [ ] **Second Wednesday:** First Release (>0.1.0)
   * [ ] **Second Friday:** Mostly MVP (1.0.0)
   * [ ] **Last Monday:** Final Release (1.Y.0)
