@@ -4,7 +4,7 @@
   * [x] 0.2.0--submit-game-results
   * [x] 0.3.0--recent-results-view-live-data-leaderboard-view-live-data
   * [x] 0.4.0--player-authentication-submissions-player-pages
-  * 0.5.0--delete-games-userSubmitted-game-comments
+  * [x] 0.5.0--delete-games-userSubmitted-game-comments
   * **1.0.0--change-the-world**
   * 1.1.0--paginate-results-view
   * 1.2.0--player-page-game-list
